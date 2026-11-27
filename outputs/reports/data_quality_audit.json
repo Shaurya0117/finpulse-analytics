@@ -1,0 +1,47 @@
+[
+  {
+    "table_name": "dim_users",
+    "raw_rows": 6578,
+    "clean_rows": 6500,
+    "duplicates_removed": 78,
+    "nulls_imputed": 420,
+    "quarantined_rows": 0,
+    "notes": "Imputed 65 out-of-range ages with median=31; standardized channel/KYC casing."
+  },
+  {
+    "table_name": "dim_merchants",
+    "raw_rows": 450,
+    "clean_rows": 450,
+    "duplicates_removed": 0,
+    "nulls_imputed": 9,
+    "quarantined_rows": 0,
+    "notes": "Normalized MCC whitespace/casing and imputed missing settlement SLA days."
+  },
+  {
+    "table_name": "dim_devices",
+    "raw_rows": 9200,
+    "clean_rows": 9200,
+    "duplicates_removed": 0,
+    "nulls_imputed": 0,
+    "quarantined_rows": 0,
+    "notes": "Flattened nested JSON specs/network objects via json_normalize."
+  },
+  {
+    "table_name": "fact_transactions",
+    "raw_rows": 122037,
+    "clean_rows": 120116,
+    "duplicates_removed": 1441,
+    "nulls_imputed": 0,
+    "quarantined_rows": 480,
+    "notes": "Normalized FX to INR, enforced FK/amount/currency checks, isolated corrupt logs to quarantine."
+  },
+  {
+    "table_name": "fact_chargebacks",
+    "raw_rows": 819,
+    "clean_rows": 819,
+    "duplicates_removed": 0,
+    "nulls_imputed": 0,
+    "quarantined_rows": 0,
+    "notes": "Validated 1-to-1 linkage against settled fact_transactions."
+  }
+]

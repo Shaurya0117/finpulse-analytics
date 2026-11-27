@@ -1,0 +1,16 @@
+gateway,payment_method,total_attempts,success_cnt,success_rate_pct,timeout_rate_pct,auth_fail_rate_pct,risk_decline_pct,avg_latency_ms,p95_latency_ms
+NPCI-UPI,UPI,30359,28844,95.01,1.31,0.95,0.45,312.5,642
+Razorpay-Sim,UPI,15320,14547,94.95,1.08,1.23,0.44,419.3,862
+PayU-Sim,UPI,9319,8753,93.93,2.24,1.09,0.39,662.4,1545
+Stripe-Sim,Debit Card,7752,7156,92.31,1.19,3.5,0.55,470.6,971
+Razorpay-Sim,Debit Card,7351,6820,92.78,1.36,2.94,0.53,418.5,853
+Razorpay-Sim,Wallet,7279,6755,92.8,1.26,3.32,0.52,419.5,867
+Stripe-Sim,Credit Card,7112,6581,92.53,1.22,3.3,0.82,472.4,967
+PayU-Sim,Debit Card,6565,6021,91.71,2.19,3.2,0.43,661.6,1516
+Razorpay-Sim,Credit Card,6512,6054,92.97,0.94,3.29,0.69,421.4,874
+PayU-Sim,Credit Card,5752,5269,91.6,2.24,3.34,0.75,648.6,1574
+PayU-Sim,Wallet,4759,4347,91.34,2.23,3.21,0.74,662.1,1588
+Razorpay-Sim,BNPL,3708,3426,92.39,1.48,3.05,0.65,419.5,860
+Razorpay-Sim,NetBanking,3531,3273,92.69,1.22,3.26,0.54,422.5,881
+PayU-Sim,BNPL,2457,2246,91.41,2.4,3.05,0.85,669.1,1584
+PayU-Sim,NetBanking,2340,2146,91.71,2.14,3.08,0.51,663.9,1480

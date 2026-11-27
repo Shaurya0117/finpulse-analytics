@@ -1,0 +1,6 @@
+rfm_segment,user_count,user_share_pct,avg_recency_days,avg_frequency,avg_monetary_inr,total_segment_gmv_inr,gmv_share_pct,total_revenue_inr
+Champions,1252,19.3,4.2,32.46,132766.47,166223615.5,37.73,1800498.94
+Loyal Customers,1647,25.39,9.0,21.07,78161.62,128732183.35,29.22,1364535.06
+At-Risk High Value,1057,16.3,64.9,18.72,77420.15,81833102.22,18.58,859543.61
+Hibernating / Low Engagement,1921,29.62,67.5,6.5,23522.92,45187531.07,10.26,478083.98
+Recent / Promising,609,9.39,4.1,7.58,30487.51,18566894.64,4.21,212506.14

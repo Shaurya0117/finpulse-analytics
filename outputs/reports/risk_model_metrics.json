@@ -1,0 +1,42 @@
+{
+  "train_rows": 84178,
+  "test_rows": 28060,
+  "test_period_start": "2026-08-29",
+  "test_period_end": "2026-10-31",
+  "test_fraud_rate_pct": 0.492,
+  "benchmarks": [
+    {
+      "model": "Rule-Based Heuristic",
+      "roc_auc": 0.968,
+      "pr_auc": 0.5271,
+      "precision_at_top5_pct": 8.38,
+      "recall_at_top5_pct": 90.58
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.9672,
+      "pr_auc": 0.4745,
+      "precision_at_top5_pct": 8.84,
+      "recall_at_top5_pct": 89.86
+    },
+    {
+      "model": "HistGradientBoosting",
+      "roc_auc": 0.9629,
+      "pr_auc": 0.4655,
+      "precision_at_top5_pct": 8.84,
+      "recall_at_top5_pct": 89.86
+    }
+  ],
+  "winning_model": "Rule-Based Heuristic",
+  "optimal_threshold_summary": {
+    "threshold": 0.25,
+    "alert_rate_pct": 0.93,
+    "precision_pct": 46.74,
+    "recall_pct": 88.41,
+    "true_positives": 122.0,
+    "false_positives": 139.0,
+    "prevented_loss_inr": 1440561.25,
+    "fp_friction_cost_inr": 75559.09,
+    "net_savings_inr": 1365002.16
+  }
+}

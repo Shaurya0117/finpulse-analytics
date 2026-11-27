@@ -1,0 +1,9 @@
+mcc_category,active_merchants,settled_txns,settled_gmv_inr,total_disputes,confirmed_fraud_txns,fraud_rate_bps,total_recovered_inr,net_fraud_loss_inr,loss_rank
+Travel & Ticketing,64,10749,93457137.2,251,216,314.29,897457.92,2328817.69,1
+Crypto & Remittance,26,4467,55098667.05,109,97,354.86,676928.62,1394624.99,2
+Gaming & Digital Goods,27,4556,11315657.7,103,97,309.21,78707.95,326869.33,3
+Luxury Retail,27,7586,118977578.49,35,12,20.06,295829.96,180171.95,4
+E-Commerce,98,27212,75665117.2,88,37,15.49,94793.78,109340.98,5
+Healthcare,44,12182,37140524.76,63,29,31.51,85628.61,99346.04,6
+Utilities & Bills,70,19371,33061336.15,71,25,16.7,63990.77,48412.89,7
+Food & Delivery,94,26115,15827308.23,99,27,11.98,28238.1,27976.48,8

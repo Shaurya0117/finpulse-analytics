@@ -1,0 +1,73 @@
+{
+  "executive_kpis": {
+    "total_users": 6500,
+    "transacting_users": 6486,
+    "active_users_last_90d": 5634,
+    "total_merchants": 450,
+    "total_devices": 9200,
+    "quarantined_rows": 480,
+    "total_attempts": 120116,
+    "settled_transactions": 112238,
+    "auth_conversion_pct": 93.44,
+    "settled_gmv_inr": 440543326.78,
+    "gross_revenue_inr": 4715167.73,
+    "confirmed_fraud_txns": 540,
+    "settled_fraud_rate_pct": 0.481,
+    "gross_fraud_gmv_inr": 5789440.12,
+    "fraud_rate_bps": 131.42,
+    "recovered_amount_inr": 2221575.71,
+    "chargeback_recovery_rate_pct": 38.37,
+    "net_fraud_loss_inr": 4515560.35,
+    "net_margin_after_fraud_inr": 199607.38,
+    "p95_latency_ms": 1008.0
+  },
+  "hypothesis_tests": [
+    {
+      "test_id": "H1_AUTH_FRAUD",
+      "question": "Does authentication method (Biometric/3DS2 vs OTP/PIN) significantly alter settled fraud rates?",
+      "method": "Pearson Chi-Square Test of Independence",
+      "statistic": 363.184,
+      "p_value": 2.083286271735113e-78,
+      "effect_summary": "OTP: 1.26%, PIN: 0.54%, 3DS2: 0.21%, Biometric: 0.14%",
+      "significant_at_05": true
+    },
+    {
+      "test_id": "H2_DEVICE_RISK_NET",
+      "question": "Do VPN/Emulator devices carry significantly higher settled fraud incidence?",
+      "method": "Pearson Chi-Square Test of Independence",
+      "statistic": 6698.25,
+      "p_value": 0.0,
+      "effect_summary": "VPN/Emulator fraud rate 7.41% vs Clean device 0.07% (109.1x relative risk)",
+      "significant_at_05": true
+    },
+    {
+      "test_id": "H3_TICKET_SIZE",
+      "question": "Are fraudulent settled transactions significantly larger in ticket size than legitimate orders?",
+      "method": "One-Sided Mann-Whitney U Test",
+      "statistic": 46285917.5,
+      "p_value": 1.433864997099834e-102,
+      "effect_summary": "Median fraud ticket INR 6,630 vs Legit INR 1,841 (3.60x)",
+      "significant_at_05": true
+    },
+    {
+      "test_id": "H4_CHECKOUT_FRICTION_CHURN",
+      "question": "Does experiencing >=2 Week-1 checkout failures reduce D30+ user retention?",
+      "method": "Pearson Chi-Square Contingency Test",
+      "statistic": 68.691,
+      "p_value": 1.151580339848263e-16,
+      "effect_summary": "D30+ retention: 65.2% (>=2 W1 failures) vs 97.1% (0-1 W1 failures)",
+      "significant_at_05": true
+    },
+    {
+      "test_id": "H5_CHANNEL_LTV",
+      "question": "Does customer gross revenue contribution differ significantly across acquisition channels?",
+      "method": "Kruskal-Wallis H-Test",
+      "statistic": 1646.538,
+      "p_value": 0.0,
+      "effect_summary": "Partner-Bank: INR 1,309, Referral: INR 974, Organic: INR 737, Paid-Search: INR 628, UPI-Promo: INR 376",
+      "significant_at_05": true
+    }
+  ],
+  "n_gmv_surge_days": 16,
+  "n_sla_incident_days": 5
+}

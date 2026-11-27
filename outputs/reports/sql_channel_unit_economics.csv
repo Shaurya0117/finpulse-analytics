@@ -1,0 +1,16 @@
+acquisition_channel,kyc_tier,total_users,transacting_users,avg_txns_per_user,avg_gmv_per_user_inr,arpu_gross_inr,fraud_loss_per_user_inr,net_contribution_per_user_inr
+Partner-Bank,Tier-3 Enhanced,342,342,37.74,147513.32,1593.53,177.33,1416.2
+Partner-Bank,Tier-2 Verified,320,320,29.15,114969.67,1198.1,46.56,1151.53
+Organic,Tier-3 Enhanced,287,287,27.53,108476.58,1166.17,78.65,1087.52
+Organic,Tier-2 Verified,710,710,19.83,76139.31,806.04,27.32,778.72
+Partner-Bank,Tier-1 Basic,102,102,17.89,68621.36,705.17,0.0,705.17
+Referral,Tier-3 Enhanced,292,292,30.79,117504.4,1238.86,793.5,445.36
+Organic,Tier-1 Basic,721,721,12.51,47595.24,498.84,171.56,327.28
+Referral,Tier-1 Basic,274,274,15.21,58674.21,636.43,379.38,257.05
+Referral,Tier-2 Verified,547,547,24.09,93580.99,1001.03,1023.12,-22.09
+Paid-Search,Tier-2 Verified,466,466,15.63,63679.71,682.2,787.87,-105.67
+UPI-Promo,Tier-1 Basic,1145,1135,6.85,27146.04,294.29,544.6,-250.31
+UPI-Promo,Tier-2 Verified,515,513,10.59,44015.8,485.47,1503.69,-1018.23
+UPI-Promo,Tier-3 Enhanced,145,145,14.11,55835.73,605.56,1846.64,-1241.08
+Paid-Search,Tier-1 Basic,421,419,9.17,37789.69,413.75,1702.66,-1288.9
+Paid-Search,Tier-3 Enhanced,213,213,20.44,83514.91,927.93,2954.69,-2026.76

@@ -1,0 +1,6 @@
+velocity_bucket,total_txns,settled_txns,confirmed_fraud_txns,settled_fraud_rate_pct,avg_ticket_inr
+Burst (<=2 min),245,242,185,76.45,10511.81
+Rapid (2-15 min),183,175,2,1.14,3434.92
+First Transaction,6492,6127,26,0.42,3904.95
+Normal (>24h),99599,92986,300,0.32,3929.7
+Same Day (15m-24h),13597,12708,27,0.21,3890.09
